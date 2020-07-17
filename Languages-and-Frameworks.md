@@ -16,6 +16,12 @@ NextJS was used because it's a react based framework, so I can get all the benef
 [React Bootstrap](https://react-bootstrap.github.io/)
 React Bootstrap made it so I didn't have to write any formatting, and still have a very clean looking webpage. React-bootstrap also doesn't require jQuery, so I don't have an aging dependency that normally ships with bootstrap.
 
+## Python
+[Python](https://www.python.org/) was used for the raspberry Pi api. This is primarily because all the official raspberry pi libraries are in python. It was also easy to implement since the communication is through REST. 
+
+## Flask
+[Flask](https://flask.palletsprojects.com/en/1.1.x/) was used because it's simple. My entire server is less than 40 lines.
+
 Other Notes:
 
 All of these frameworks have very large companies backing them or relying on them, so there is no fear of my technology becoming obsolete in the future. 

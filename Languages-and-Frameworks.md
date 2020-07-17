@@ -10,7 +10,7 @@ React was used to optimize code reuse. I was able to take a Navbar I made for a 
 
 ## NextJS
 [NextJS](https://nextjs.org/)
-NextJS was used because it's a react based framework, so I can get all the benefits of using react on the backend. NextJS also allows react components that are constant across different pages to stay rendered. So the navbar for the main UI stays rendered. I'm going for a very high usability approach to this app, and NextJS helps me to keep the front-end acting fast, looking consistent, and simple
+NextJS was used because it's a react based framework, so I can get all the benefits of using react on the backend. NextJS also allows react components that are constant across different pages to stay rendered. So the navbar for the main UI stays rendered. I'm going for a very high usability approach to this app, and NextJS helps me to keep the front-end acting fast and consistently
 
 ## React-Bootstrap
 [React Bootstrap](https://react-bootstrap.github.io/)

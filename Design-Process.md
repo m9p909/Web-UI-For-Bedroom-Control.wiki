@@ -36,7 +36,7 @@ list of tabs:
 - another tab to show that the navbar works
 - gets data from another server
 - full build and testing scripts
-- Sensors should be offline, (no port to internet) for privacy, a mic might be added in the near future
+- Sensors should be offline, (no port to internet) for privacy, a mic might be added in the near future to sense if room is empty
 
 list of tabs:
 - Main(displays temp, humidity, light content, is my room empty, is door open) 

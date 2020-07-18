@@ -40,5 +40,10 @@ list of tabs:
 list of tabs:
 - Main(displays temp, humidity, light content, is my room empty, is door open) 
 
-I followed a layered architecture in my design plan, it looks very similar to my sequence diagram in the Backend section. 
+The project followed a layered architecture in my design plan, it looks very similar to my sequence diagram in the Backend section. Between each layer, there were initially dummy functions that returned static or random values to take the place of the actual values. In this case the values that are random are the values that would normally be read by the sensor. 
+
+![](https://i.ibb.co/mBrT2k7/layered-Architecture.png)
+
+It also followed a client-server architecture, since there was a client and a server.
+
 

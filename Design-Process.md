@@ -44,6 +44,8 @@ The project followed a layered architecture in my design plan, it looks very sim
 
 ![](https://i.ibb.co/mBrT2k7/layered-Architecture.png)
 
-It also followed a client-server architecture, since there was a client and a server.
+It also followed a client-server architecture, since there was a client and a server. There is also a broker pattern, where the NodeJS server acts as the client and the flask server is the broker, and the sensor is the remote object.
+
+These patterns were Identified and planned out in advance. 
 
 

@@ -1,7 +1,7 @@
 Welcome to the Web-UI-For-Bedroom-Control wiki!
 
 
-This app will eventually be the main user interface for my raspberry pi bedroom control monitoring system.
+This app will eventually be the main user interface for my raspberry pi bedroom control monitoring system. Welcome to my project! Since I've got a pretty much guaranteed A+ in my Software Engineering course, I thought I'd use this project as an excuse to put a lot more time into a project I've already been thinking about for a while. So here it is!
 
 ### Features(this was mostly brainstorming, hopefully most of these will eventually be implemented)
 - modify RoomMate notification system (Add remove or rearrange members)

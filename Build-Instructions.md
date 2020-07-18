@@ -2,7 +2,11 @@
 This app will eventually be the main user interface for my raspberry pi bedroom control and monitoring system. 
 
 
-Build instructions:
+install and run instructions:
+1. Install flask
+2. run main.py
+3. npm install in the my-app folder
+4. npm run start or npm run dev
 
 Python Module: will need to install flask using 'pip install flask'. Then just run the main.py and the raspberry pi server is up and running. There is a venv in the repo, however it most likely won't work with your computer. You might need to delete this folder and make a new venv. 
 

@@ -1,28 +1,28 @@
 # Files made by Jack
 
-##Raspberry Pi Server module:
+## Raspberry Pi Server module:
 all .py files
 
-##NextJS module:
-###Components
+## NextJS module:
+### Components
 NavBar.tsx (except for a couple lines)
 NavButton.tsx
 
-###lib
+### lib
 
 RaspberryPi.ts
 
-###pages
+### pages
 
 _app.tsx (added a couple lines to a template, such as importing bootstrap, and adding the navbar)
 index.tsx
 
-###tests
+### tests
 
 RaspberryPi.test.ts
 NavBar.test.tsx
 
-###testutils
+### testutils
 
 setuptest.py
 

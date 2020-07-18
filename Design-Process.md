@@ -40,6 +40,19 @@ list of tabs:
 list of tabs:
 - Main(displays temp, humidity, light content, is my room empty, is door open) 
 
+### Initial list of requirements:
+- front page lists the temperature, humidity, light content, is door open
+- motivational quote button should also display a quote in case I'm not in my room
+- is computer on indicator
+- windows or linux indicator
+- fan on or off switch
+- page with mood buttons
+- Light switch
+- Simulation for all these elements, maybe prints to web console
+
+In the initial list, I'd planned to just write Typescript to simulate all these functions however I realized it would be more interesting  to make a comprehensive demo of a very small part of the system instead of a weak demo of a lot of pieces of the system. 
+
+### Architecture 
 The project followed a layered architecture in my design plan, it looks very similar to my sequence diagram in the Backend section. Between each layer, there were initially dummy functions that returned static or random values to take the place of the actual values. In this case the values that are random are the values that would normally be read by the sensor. 
 
 ![](https://i.ibb.co/mBrT2k7/layered-Architecture.png)

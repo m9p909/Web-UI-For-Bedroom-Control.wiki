@@ -13,4 +13,7 @@ The above diagram shows how I imagined the system would work, only variables and
 
 In terms of UX design criteria, Response time is a primary reason I used React and NextJS. NextJS saves common react objects between pages so you'll notice that when clicking between the blank page and the main page there is barely any response time and the website doesn't refresh. The UI is also very easy to use on any Device thanks to Bootstrap. 
 
+## State Machine of UI
+![StateMachine](https://i.ibb.co/dtH5J5S/Screenshot-2020-07-17-20-16-54.png)
+
 

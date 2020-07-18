@@ -36,6 +36,7 @@ list of tabs:
 - another tab to show that the navbar works
 - gets data from another server
 - full build and testing scripts
+- Sensors should be offline, (no port to internet) for privacy
 
 list of tabs:
 - Main(displays temp, humidity, light content, is my room empty, is door open) 

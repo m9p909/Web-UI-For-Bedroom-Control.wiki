@@ -3,12 +3,14 @@ This app will eventually be the main user interface for my raspberry pi bedroom 
 
 
 install and run instructions:
-1. Install flask
-2. run main.py
-3. npm install in the my-app folder
-4. npm run start or npm run dev
 
-It's very important to start the python module first then the nextJS module. The nextJS module doesn't have proper error handling yet so i could fail without error if the python module isn't up.
+1. Install flask 'pip install flask
+2. run main.py
+* its very important that the python server is started first since the webpage does not error handle very well(yet)
+3. npm install in the my-app folder
+4. if build was successful: npm run start otherwise npm run dev or npm run build
+
+
 
 Python Module: will need to install flask using 'pip install flask'. Then just run the main.py and the raspberry pi server is up and running. There is a venv in the repo, however it most likely won't work with your computer. You might need to delete this folder and make a new venv. 
 

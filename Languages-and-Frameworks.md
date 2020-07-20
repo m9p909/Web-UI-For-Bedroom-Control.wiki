@@ -24,5 +24,5 @@ React Bootstrap made it so I didn't have to write any formatting, and still have
 
 Other Notes:
 
-All of these frameworks have very large companies backing them or relying on them, so there is no fear of my technology becoming obsolete in the future. 
+All of these frameworks have very large companies backing them or relying on them, so there is no fear of my technology becoming obsolete in the near future. 
 

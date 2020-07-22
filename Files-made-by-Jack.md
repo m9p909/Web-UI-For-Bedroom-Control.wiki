@@ -16,6 +16,7 @@ RaspberryPi.ts
 
 _app.tsx (added a couple lines to a template, such as importing bootstrap, and adding the navbar)
 index.tsx
+ControlPanel.tsx
 
 ### tests
 
